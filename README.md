@@ -2,7 +2,7 @@
 
 I put this project together to explore modern portfolio allocation. If you've studied finance, you know the classic Markowitz model is great in theory but can be super unstable in practice because of covariance matrix inversion. So, I decided to implement the Hierarchical Risk Parity model in Python to see how machine learning can fix this.
 
-## What's the idea here?
+## What's the idea here ?
 
 Instead of treating all assets the same, HRP groups them based on how they behave in the market. I used hierarchical clustering which is an unsupervised learning technique to build a tree of assets. Then, I used a recursive bisection algorithm to allocate weights, less risky clusters get more capital
 
@@ -22,3 +22,12 @@ I fetched 5 years of daily data using `yfinance`. To make this model effective, 
 
 I calculated daily returns and the empirical correlation matrix, then converted it into a distance matrix using the formula D = sqrt(0.5 * (1 - rho)). 
 I used `scipy.cluster.hierarchy` to generate the linkages and plot the dendrogram alongside a correlation heatmap.
+
+## Technologies and Libraries Used
+* **Python**
+* **NumPy**
+* **SciPy**
+* **Matplotlib**
+
+---
+*Author : Mehdi Belhamiti*
