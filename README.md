@@ -16,8 +16,8 @@ I fetched 5 years of daily data using `yfinance`. To make this model effective, 
   - USO : Crude oil, which depends largely on supply shocks
   - VNQ : US Real Estate, reacting differently from tech or standard industries.
   - EEM : Emerging market equities, which often don't follow the US economy perfectly.
-  - BTC-USD : Bitcoin, a highly volatile asset.
-  - UUP : US Dollar index, because currencies often move inversely to commodities.
+  - BTC-USD : Bitcoin, a highly volatile asset
+  - UUP : US Dollar index, because currencies often move inversely to commodities
   - FXY : Japanese Yen, a safe-haven currency with decoupled economic cycles.
 
 I calculated daily returns and the empirical correlation matrix, then converted it into a distance matrix using the formula D = sqrt(0.5 * (1 - rho)). 
