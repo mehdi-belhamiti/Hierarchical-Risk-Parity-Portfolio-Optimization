@@ -11,7 +11,7 @@ I put this project together to explore modern portfolio allocation. If you've st
 
 Instead of treating all assets the same, HRP groups them based on how they behave in the market. I used hierarchical clustering which is an unsupervised learning technique to build a tree of assets. Then, I used a recursive bisection algorithm to allocate weights, less risky clusters get more capital
 
-## What I actually coded :
+## Project Overview
 
 I fetched 5 years of daily data using `yfinance`. To make this model effective, I chose 10 completely different assets to ensure a truly diversified universe with negative correlations. Here is a quick breakdown of what I picked and why:
   - SPY : S&P 500 index, representing standard US equities.
