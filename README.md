@@ -2,7 +2,7 @@
 
 I put this project together to explore modern portfolio allocation. If you've studied finance, you know the classic Markowitz model is great in theory but can be super unstable in practice because of covariance matrix inversion. So, I decided to implement the Hierarchical Risk Parity model in Python to see how machine learning can fix this.
 
-## Returns modelisation
+## Daily returns modelisation
 
 <img width="841" height="548" alt="image" src="https://github.com/user-attachments/assets/e556d4ec-5b5f-4a0d-97e1-db5ecefb9d7a" />
 
